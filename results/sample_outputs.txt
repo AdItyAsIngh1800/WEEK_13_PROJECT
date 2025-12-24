@@ -1,0 +1,60 @@
+I absolutely love this product, it exceeded my expectations.
+Sentiment: POSITIVE | Confidence: 1.00
+----------------------------------------
+This is the best phone I have ever used.
+Sentiment: POSITIVE | Confidence: 1.00
+----------------------------------------
+Amazing experience from start to finish.
+Sentiment: POSITIVE | Confidence: 1.00
+----------------------------------------
+The app works flawlessly and is very intuitive.
+Sentiment: POSITIVE | Confidence: 1.00
+----------------------------------------
+Best purchase I’ve made this year!
+Sentiment: POSITIVE | Confidence: 1.00
+----------------------------------------
+This is the worst service I have ever experienced.
+Sentiment: NEGATIVE | Confidence: 1.00
+----------------------------------------
+I regret buying this product, it was a waste of money.
+Sentiment: NEGATIVE | Confidence: 1.00
+----------------------------------------
+The customer support was terrible and unhelpful.
+Sentiment: NEGATIVE | Confidence: 1.00
+----------------------------------------
+Completely disappointed, nothing worked as promised.
+Sentiment: NEGATIVE | Confidence: 1.00
+----------------------------------------
+Horrible experience, I will never use this again.
+Sentiment: NEGATIVE | Confidence: 1.00
+----------------------------------------
+The movie was okay, not great but not terrible either.
+Sentiment: POSITIVE | Confidence: 0.90
+----------------------------------------
+It works fine, but I expected more for the price.
+Sentiment: NEGATIVE | Confidence: 0.55
+----------------------------------------
+The product does its job, nothing special.
+Sentiment: NEGATIVE | Confidence: 1.00
+----------------------------------------
+Some features are good, others are very frustrating.
+Sentiment: NEGATIVE | Confidence: 0.80
+----------------------------------------
+The update fixed some bugs but introduced new ones.
+Sentiment: POSITIVE | Confidence: 0.57
+----------------------------------------
+Yeah, this phone totally didn’t crash at all.
+Sentiment: POSITIVE | Confidence: 0.99
+----------------------------------------
+Great, another app that freezes constantly.
+Sentiment: POSITIVE | Confidence: 1.00
+----------------------------------------
+I waited only three hours for customer support, fantastic.
+Sentiment: POSITIVE | Confidence: 0.97
+----------------------------------------
+Love how the battery dies in just two hours.
+Sentiment: POSITIVE | Confidence: 0.53
+----------------------------------------
+Perfect product… if you enjoy wasting money.
+Sentiment: POSITIVE | Confidence: 1.00
+----------------------------------------
